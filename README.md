@@ -14,12 +14,12 @@
 
 以上为简化站姿示意图，点击图片可查看大图。
 
-| 机型 | 类型 | 查看文件 | 下载 |
-| :--- | :--- | :--- | :--- |
-| C1 | 四足 | [C1.urdf](models/C1.urdf) | [下载](https://github.com/GalileoRoboticsHQ/galileo-simulation-models/raw/refs/heads/main/models/C1.urdf) |
-| C1-W | 轮足 | [C1-W.urdf](models/C1-W.urdf) | [下载](https://github.com/GalileoRoboticsHQ/galileo-simulation-models/raw/refs/heads/main/models/C1-W.urdf) |
-| E1 | 四足 | [E1.urdf](models/E1.urdf) | [下载](https://github.com/GalileoRoboticsHQ/galileo-simulation-models/raw/refs/heads/main/models/E1.urdf) |
-| E1-W | 轮足 | [E1-W.urdf](models/E1-W.urdf) | [下载](https://github.com/GalileoRoboticsHQ/galileo-simulation-models/raw/refs/heads/main/models/E1-W.urdf) |
+| 机型 | 查看文件 | 下载 |
+| :--- | :--- | :--- |
+| C1 | [C1.urdf](models/C1.urdf) | [下载](https://github.com/GalileoRoboticsHQ/galileo-simulation-models/raw/refs/heads/main/models/C1.urdf) |
+| C1-W | [C1-W.urdf](models/C1-W.urdf) | [下载](https://github.com/GalileoRoboticsHQ/galileo-simulation-models/raw/refs/heads/main/models/C1-W.urdf) |
+| E1 | [E1.urdf](models/E1.urdf) | [下载](https://github.com/GalileoRoboticsHQ/galileo-simulation-models/raw/refs/heads/main/models/E1.urdf) |
+| E1-W | [E1-W.urdf](models/E1-W.urdf) | [下载](https://github.com/GalileoRoboticsHQ/galileo-simulation-models/raw/refs/heads/main/models/E1-W.urdf) |
 
 
 ## 2. 使用 URDF Viewer

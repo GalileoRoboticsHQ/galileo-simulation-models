@@ -14,12 +14,12 @@ This repository provides the original URDF files for Galileo quadruped and wheel
 
 The previews show simplified standing poses. Select an image to enlarge it.
 
-| Model | Type | View file | Download |
-| :--- | :--- | :--- | :--- |
-| C1 | Quadruped | [C1.urdf](models/C1.urdf) | [Download](https://github.com/GalileoRoboticsHQ/galileo-simulation-models/raw/refs/heads/main/models/C1.urdf) |
-| C1-W | Wheeled-legged | [C1-W.urdf](models/C1-W.urdf) | [Download](https://github.com/GalileoRoboticsHQ/galileo-simulation-models/raw/refs/heads/main/models/C1-W.urdf) |
-| E1 | Quadruped | [E1.urdf](models/E1.urdf) | [Download](https://github.com/GalileoRoboticsHQ/galileo-simulation-models/raw/refs/heads/main/models/E1.urdf) |
-| E1-W | Wheeled-legged | [E1-W.urdf](models/E1-W.urdf) | [Download](https://github.com/GalileoRoboticsHQ/galileo-simulation-models/raw/refs/heads/main/models/E1-W.urdf) |
+| Model | View file | Download |
+| :--- | :--- | :--- |
+| C1 | [C1.urdf](models/C1.urdf) | [Download](https://github.com/GalileoRoboticsHQ/galileo-simulation-models/raw/refs/heads/main/models/C1.urdf) |
+| C1-W | [C1-W.urdf](models/C1-W.urdf) | [Download](https://github.com/GalileoRoboticsHQ/galileo-simulation-models/raw/refs/heads/main/models/C1-W.urdf) |
+| E1 | [E1.urdf](models/E1.urdf) | [Download](https://github.com/GalileoRoboticsHQ/galileo-simulation-models/raw/refs/heads/main/models/E1.urdf) |
+| E1-W | [E1-W.urdf](models/E1-W.urdf) | [Download](https://github.com/GalileoRoboticsHQ/galileo-simulation-models/raw/refs/heads/main/models/E1-W.urdf) |
 
 The C1 and E1 require additional STL meshes to display their full appearance. These meshes are not included in this repository.
 
