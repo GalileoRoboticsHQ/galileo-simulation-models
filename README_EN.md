@@ -1,6 +1,6 @@
 # Galileo Simulation Models
 
-[简体中文](README.md) | [Download all files](https://github.com/GalileoRoboticsHQ/galileo-simulation-models/archive/refs/heads/main.zip) | [Download URDF Viewer for Windows](https://github.com/GalileoRoboticsHQ/galileo-simulation-models/raw/refs/heads/main/URDF-Viewer.zip)
+[简体中文](README.md) | [Download all files](https://github.com/GalileoRoboticsHQ/galileo-simulation-models/archive/refs/heads/main.zip) | [Download offline 3D viewer](https://github.com/GalileoRoboticsHQ/galileo-simulation-models/raw/refs/heads/main/viewer.html) | [Download URDF Viewer for Windows](https://github.com/GalileoRoboticsHQ/galileo-simulation-models/raw/refs/heads/main/URDF-Viewer.zip)
 
 ## 1. Robot Models
 
@@ -23,7 +23,13 @@ The previews show simplified standing poses. Select an image to enlarge it.
 
 The C1 and E1 require additional STL meshes to display their full appearance. These meshes are not included in this repository.
 
-## 2. Using URDF Viewer
+## 2. Offline 3D Viewer
+
+Download [viewer.html](https://github.com/GalileoRoboticsHQ/galileo-simulation-models/raw/refs/heads/main/viewer.html) and open it in a browser. Select **English** to switch languages. No installation or internet connection is required after download.
+
+Choose a built-in model, drag to rotate, scroll to zoom, and adjust the leg joints. Switch between **Visual** and **Collision** to compare shapes. This viewer contains simplified versions of all four robots. To open your own URDF files, use the Windows viewer below.
+
+## 3. URDF Viewer for Windows
 
 1. Download and extract the entire [URDF-Viewer.zip](https://github.com/GalileoRoboticsHQ/galileo-simulation-models/raw/refs/heads/main/URDF-Viewer.zip) archive. The viewer uses the Python environment bundled with FreeCAD 1.1. See `README.txt` in the archive for path settings.
 2. Double-click `URDF-Viewer.cmd`. Select **打开 URDF** (Open URDF) in the upper right and choose a file from the table, or drag the downloaded file into the window.
