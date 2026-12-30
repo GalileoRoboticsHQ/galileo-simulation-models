@@ -21,7 +21,6 @@
 | E1 | 四足 | [E1.urdf](models/E1.urdf) | [下载](https://github.com/GalileoRoboticsHQ/galileo-simulation-models/raw/refs/heads/main/models/E1.urdf) |
 | E1-W | 轮足 | [E1-W.urdf](models/E1-W.urdf) | [下载](https://github.com/GalileoRoboticsHQ/galileo-simulation-models/raw/refs/heads/main/models/E1-W.urdf) |
 
-C1 和 E1 的完整外观需要配套的 STL 网格文件，仓库未包含这些文件。
 
 ## 2. 使用 URDF Viewer
 
