@@ -6,6 +6,14 @@
 
 本仓库提供 Galileo 四足和轮足机器人的原始 URDF 文件。
 
+| C1 · 四足 | C1-W · 轮足 |
+| :---: | :---: |
+| [![C1 站姿示意图](previews/C1.png)](previews/C1.png) | [![C1-W 站姿示意图](previews/C1-W.png)](previews/C1-W.png) |
+| **E1 · 四足** | **E1-W · 轮足** |
+| [![E1 站姿示意图](previews/E1.png)](previews/E1.png) | [![E1-W 站姿示意图](previews/E1-W.png)](previews/E1-W.png) |
+
+以上为简化站姿示意图，点击图片可查看大图。
+
 | 机型 | 类型 | 查看文件 | 下载 |
 | :--- | :--- | :--- | :--- |
 | C1 | 四足 | [C1.urdf](models/C1.urdf) | [下载](https://github.com/GalileoRoboticsHQ/galileo-simulation-models/raw/refs/heads/main/models/C1.urdf) |

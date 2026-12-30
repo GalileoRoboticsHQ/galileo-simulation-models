@@ -6,6 +6,14 @@
 
 This repository provides the original URDF files for Galileo quadruped and wheeled-legged robots.
 
+| C1 · Quadruped | C1-W · Wheeled-legged |
+| :---: | :---: |
+| [![C1 standing pose](previews/C1.png)](previews/C1.png) | [![C1-W standing pose](previews/C1-W.png)](previews/C1-W.png) |
+| **E1 · Quadruped** | **E1-W · Wheeled-legged** |
+| [![E1 standing pose](previews/E1.png)](previews/E1.png) | [![E1-W standing pose](previews/E1-W.png)](previews/E1-W.png) |
+
+The previews show simplified standing poses. Select an image to enlarge it.
+
 | Model | Type | View file | Download |
 | :--- | :--- | :--- | :--- |
 | C1 | Quadruped | [C1.urdf](models/C1.urdf) | [Download](https://github.com/GalileoRoboticsHQ/galileo-simulation-models/raw/refs/heads/main/models/C1.urdf) |
