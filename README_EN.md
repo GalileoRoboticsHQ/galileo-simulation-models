@@ -1,6 +1,6 @@
 # Galileo Simulation Models
 
-[简体中文](README.md) | [Download all files](https://github.com/GalileoRoboticsHQ/galileo-simulation-models/archive/refs/heads/main.zip) | [Download offline 3D viewer](https://github.com/GalileoRoboticsHQ/galileo-simulation-models/raw/refs/heads/main/viewer.html) | [Download URDF Viewer for Windows](https://github.com/GalileoRoboticsHQ/galileo-simulation-models/raw/refs/heads/main/URDF-Viewer.zip)
+[简体中文](README.md) | [Download all files](https://github.com/GalileoRoboticsHQ/galileo-simulation-models/archive/refs/heads/main.zip) | [Download offline 3D viewer (ZIP)](https://github.com/GalileoRoboticsHQ/galileo-simulation-models/raw/refs/heads/main/Galileo-3D-Viewer.zip) | [Download URDF Viewer for Windows](https://github.com/GalileoRoboticsHQ/galileo-simulation-models/raw/refs/heads/main/URDF-Viewer.zip)
 
 ## 1. Robot Models
 
@@ -25,9 +25,13 @@ The C1 and E1 require additional STL meshes to display their full appearance. Th
 
 ## 2. Offline 3D Viewer
 
-Download [viewer.html](https://github.com/GalileoRoboticsHQ/galileo-simulation-models/raw/refs/heads/main/viewer.html) and open it in a browser. Select **English** to switch languages. No installation or internet connection is required after download.
+[Download Galileo-3D-Viewer.zip](https://github.com/GalileoRoboticsHQ/galileo-simulation-models/raw/refs/heads/main/Galileo-3D-Viewer.zip), extract it, and open `viewer.html` in a browser. Select **English** to switch languages. No installation or internet connection is required after download.
 
-Choose a built-in model, drag to rotate, scroll to zoom, and adjust the leg joints. Switch between **Visual** and **Collision** to compare shapes. This viewer contains simplified versions of all four robots. To open your own URDF files, use the Windows viewer below.
+1. Choose a robot. Click a leg on the model or select it under **Leg controls**.
+2. Adjust the selected leg’s hip, thigh, and calf independently of the other legs. On the C1-W and E1-W, you can also adjust each wheel’s angle.
+3. **Reset leg** restores only the selected leg. **Reset all** restores the current model’s four legs and default view.
+
+Drag to rotate and scroll or pinch to zoom. The viewer includes four simplified models. To open original URDF files, use the Windows viewer below.
 
 ## 3. URDF Viewer for Windows
 

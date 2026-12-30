@@ -1,6 +1,6 @@
 # Galileo Simulation Models
 
-[English](README_EN.md) | [下载全部文件](https://github.com/GalileoRoboticsHQ/galileo-simulation-models/archive/refs/heads/main.zip) | [下载离线 3D 查看器](https://github.com/GalileoRoboticsHQ/galileo-simulation-models/raw/refs/heads/main/viewer.html) | [下载 URDF Viewer（Windows）](https://github.com/GalileoRoboticsHQ/galileo-simulation-models/raw/refs/heads/main/URDF-Viewer.zip)
+[English](README_EN.md) | [下载全部文件](https://github.com/GalileoRoboticsHQ/galileo-simulation-models/archive/refs/heads/main.zip) | [下载离线 3D 查看器（ZIP）](https://github.com/GalileoRoboticsHQ/galileo-simulation-models/raw/refs/heads/main/Galileo-3D-Viewer.zip) | [下载 URDF Viewer（Windows）](https://github.com/GalileoRoboticsHQ/galileo-simulation-models/raw/refs/heads/main/URDF-Viewer.zip)
 
 ## 1. 机器人模型
 
@@ -23,9 +23,13 @@
 
 ## 2. 离线 3D 查看器（浏览器）
 
-下载 [viewer.html](https://github.com/GalileoRoboticsHQ/galileo-simulation-models/raw/refs/heads/main/viewer.html)，双击用浏览器打开，无需安装软件，下载后可离线使用。
+[下载 Galileo-3D-Viewer.zip](https://github.com/GalileoRoboticsHQ/galileo-simulation-models/raw/refs/heads/main/Galileo-3D-Viewer.zip)，解压后双击 `viewer.html`。无需安装软件，断网也可使用。
 
-选择机型后，可拖动旋转、滚轮缩放、调节腿部关节，也可切换「外观模型」和「碰撞几何」。此查看器仅展示内置的四款简化模型。如需打开原始 URDF 文件，请使用下方的 Windows 版查看器。
+1. 选择机型。点击模型上的腿，或用「单腿调节」中的左前、右前、左后、右后按钮选腿。
+2. 拖动滑块，单独调整选中腿的髋部、大腿和小腿。C1-W 和 E1-W 还可单独调节每个车轮的转角。
+3. 「重置本腿」只恢复选中的腿。「全部重置」恢复当前机型的四条腿和默认视角。
+
+拖动模型可旋转，滚轮或双指可缩放。查看器内置四款简化模型。如需打开原始 URDF 文件，请使用下方的 Windows 版查看器。
 
 ## 3. URDF Viewer（Windows）
 
