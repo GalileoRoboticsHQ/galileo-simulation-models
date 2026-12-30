@@ -1,8 +1,18 @@
 # Galileo 机器人仿真模型
 
-Galileo C1、C1-W、E1 和 E1-W 的 URDF 模型。点击下表中的**独立版**即可查看或下载单个模型，无需额外的网格文件。
+Galileo C1、C1-W、E1 和 E1-W 的 URDF 模型。点击图片，在 GitHub 中旋转查看对应机型的简化站姿。
 
-[下载完整模型包](https://github.com/GalileoRoboticsHQ/galileo-simulation-models/archive/refs/heads/main.zip)
+[**下载离线 3D 查看器**](https://github.com/GalileoRoboticsHQ/galileo-simulation-models/raw/refs/heads/main/viewer.html) · [下载完整模型包](https://github.com/GalileoRoboticsHQ/galileo-simulation-models/archive/refs/heads/main.zip)
+
+| C1 · 四足 | C1-W · 轮足 |
+| :---: | :---: |
+| [![C1](previews/C1.png)](previews/C1.stl) | [![C1-W](previews/C1-W.png)](previews/C1-W.stl) |
+| **E1 · 四足** | **E1-W · 轮足** |
+| [![E1](previews/E1.png)](previews/E1.stl) | [![E1-W](previews/E1-W.png)](previews/E1-W.stl) |
+
+下载后用浏览器打开 `viewer.html`，可以切换机型、旋转缩放、调节腿部关节角度，以及对照外观和碰撞几何。查看器支持中英文，无需安装软件。图中的 STL 是静态展示快照，仿真请使用下面的 URDF 文件。
+
+## 下载 URDF
 
 | 型号 | 类型 | 转动关节 | 独立版 | 原始文件 |
 | --- | --- | ---: | --- | --- |
@@ -18,5 +28,7 @@ Galileo C1、C1-W、E1 和 E1-W 的 URDF 模型。点击下表中的**独立版*
 - 示例站姿下，每条腿的 `hip`、`thigh`、`calf` 关节角分别为 `0`、`0.7`、`-1.4` 弧度。轮足机型的 `foot` 角为 `0`。所有机型的根连杆均为 `base_link`。
 
 ## Galileo simulation models
+
+Click a model image above to open its 3D snapshot on GitHub. Download [viewer.html](https://github.com/GalileoRoboticsHQ/galileo-simulation-models/raw/refs/heads/main/viewer.html) and open it locally to adjust the pose and compare visual and collision geometry offline.
 
 Choose a standalone URDF in the fourth column for a self-contained model. The last column links to the unmodified source files. C1 and E1 use collision shapes in place of missing visual meshes. All four standalone models include simplified hip visuals and preserve the original joint, inertia and collision data.
